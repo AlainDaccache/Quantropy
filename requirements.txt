@@ -10,7 +10,7 @@ colorama==0.4.4
 configparser==5.0.1
 crayons==0.4.0
 cycler==0.10.0
-docutils==0.16
+docutils==0.23.1
 et-xmlfile==1.0.1
 idna==2.10
 imagesize==1.2.0
